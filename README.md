@@ -14,3 +14,5 @@ Is it native?
 
 Does it lags
 > No no no
+
+This is the PC Version 2002 that it needs to have Enhanced Edition mod applied.
