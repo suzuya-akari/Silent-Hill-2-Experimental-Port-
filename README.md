@@ -11,5 +11,6 @@ Silent Hill 2 Android port is a direct port of Cutarev Nintendo Switch port with
 
 Is it native?
 > Yes
+
 Does it lags
 > No no no
