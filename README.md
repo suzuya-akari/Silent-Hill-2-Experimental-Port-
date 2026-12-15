@@ -8,3 +8,8 @@ Original NX port by Cutarev but now on Android.
 *In my restless dream, i saw an Android port of Silent Hill 2.*
 
 Silent Hill 2 Android port is a direct port of Cutarev Nintendo Switch port with experimental changes and optimization for Android.
+
+Is it native?
+> Yes
+Does it lags
+> No no no
